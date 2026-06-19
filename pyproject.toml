@@ -1,0 +1,17 @@
+[project]
+name = "llmops-rag-demo"
+version = "0.1.0"
+description = "Simple RAG demo with Ollama (Gemma3n:E2B), LangChain, and Streamlit"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=0.3.0",
+    "langchain-community>=0.3.0",
+    "langchain-ollama>=0.2.0",
+    "langchain-text-splitters>=0.3.0",
+    "streamlit>=1.39.0",
+    "faiss-cpu>=1.9.0",
+    "pypdf>=5.0.0",
+]
+
+[tool.uv]
+package = false
